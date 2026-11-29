@@ -1,7 +1,7 @@
 {
-  "fecha": "28/11/2026 16:20 hrs",
+  "fecha": "28/11/2026 22:26 hrs",
   "total_skus": 684,
-  "exitosos": 618,
+  "exitosos": 616,
   "fallos": [
     {
       "retailer": "alvi",
@@ -135,12 +135,12 @@
     },
     {
       "retailer": "santaisabel",
-      "sku_interno": "TC-615",
+      "sku_interno": "TC-643",
       "error": "HTTP 404"
     },
     {
       "retailer": "santaisabel",
-      "sku_interno": "TC-643",
+      "sku_interno": "TC-657",
       "error": "HTTP 404"
     },
     {
@@ -205,6 +205,11 @@
     },
     {
       "retailer": "tottus",
+      "sku_interno": "TC-113",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
       "sku_interno": "TC-124",
       "error": "Sin stock"
     },
@@ -251,6 +256,11 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-586",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-593",
       "error": "Sin stock"
     },
     {
