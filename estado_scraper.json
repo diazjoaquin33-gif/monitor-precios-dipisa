@@ -1,7 +1,7 @@
 {
-  "fecha": "28/11/2026 22:26 hrs",
+  "fecha": "29/11/2026 09:06 hrs",
   "total_skus": 684,
-  "exitosos": 616,
+  "exitosos": 610,
   "fallos": [
     {
       "retailer": "alvi",
@@ -135,6 +135,11 @@
     },
     {
       "retailer": "santaisabel",
+      "sku_interno": "TC-615",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
       "sku_interno": "TC-643",
       "error": "HTTP 404"
     },
@@ -184,14 +189,9 @@
       "error": "SKU '4791741' no encontrado en Instaleap"
     },
     {
-      "retailer": "centralmayorista",
-      "sku_interno": "TC-425",
-      "error": "SKU '760732' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "centralmayorista",
-      "sku_interno": "TC-454",
-      "error": "SKU '665043' no encontrado en Instaleap"
+      "retailer": "tottus",
+      "sku_interno": "TC-025",
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -202,6 +202,11 @@
       "retailer": "tottus",
       "sku_interno": "TC-108",
       "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-112",
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -237,6 +242,21 @@
       "retailer": "tottus",
       "sku_interno": "TC-268",
       "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-272",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-278",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-282",
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -287,6 +307,16 @@
       "retailer": "tottus",
       "sku_interno": "TC-674",
       "error": "Sin stock"
+    },
+    {
+      "retailer": "centralmayorista",
+      "sku_interno": "TC-425",
+      "error": "SKU '760732' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "centralmayorista",
+      "sku_interno": "TC-454",
+      "error": "SKU '665043' no encontrado en Instaleap"
     },
     {
       "retailer": "liquimax",
