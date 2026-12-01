@@ -1,7 +1,7 @@
 {
-  "fecha": "30/11/2026 10:49 hrs",
+  "fecha": "01/12/2026 06:34 hrs",
   "total_skus": 684,
-  "exitosos": 607,
+  "exitosos": 600,
   "fallos": [
     {
       "retailer": "alvi",
@@ -75,6 +75,11 @@
     },
     {
       "retailer": "santaisabel",
+      "sku_interno": "TC-014",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
       "sku_interno": "TC-017",
       "error": "HTTP 404"
     },
@@ -101,6 +106,11 @@
     {
       "retailer": "santaisabel",
       "sku_interno": "TC-248",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
+      "sku_interno": "TC-249",
       "error": "HTTP 404"
     },
     {
@@ -135,6 +145,11 @@
     },
     {
       "retailer": "santaisabel",
+      "sku_interno": "TC-395",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
       "sku_interno": "TC-583",
       "error": "HTTP 404"
     },
@@ -154,8 +169,8 @@
       "error": "HTTP 404"
     },
     {
-      "retailer": "santaisabel",
-      "sku_interno": "TC-657",
+      "retailer": "jumbo",
+      "sku_interno": "TC-355",
       "error": "HTTP 404"
     },
     {
@@ -205,6 +220,11 @@
     },
     {
       "retailer": "acuenta",
+      "sku_interno": "TC-325",
+      "error": "SKU '4937740' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "acuenta",
       "sku_interno": "TC-701",
       "error": "SKU '931038' no encontrado en Instaleap"
     },
@@ -212,6 +232,16 @@
       "retailer": "acuenta",
       "sku_interno": "TC-702",
       "error": "SKU '4668478' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "acuenta",
+      "sku_interno": "TC-703",
+      "error": "SKU '1081030' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "centralmayorista",
+      "sku_interno": "TC-422",
+      "error": "SKU '753133' no encontrado en Instaleap"
     },
     {
       "retailer": "centralmayorista",
@@ -222,6 +252,16 @@
       "retailer": "centralmayorista",
       "sku_interno": "TC-454",
       "error": "SKU '665043' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "centralmayorista",
+      "sku_interno": "TC-457",
+      "error": "SKU '5139034' no encontrado en Instaleap"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-010",
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -286,11 +326,6 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-283",
-      "error": "Sin stock"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-374",
       "error": "Sin stock"
     },
     {
