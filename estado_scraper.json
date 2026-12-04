@@ -1,7 +1,7 @@
 {
-  "fecha": "03/12/2026 10:34 hrs",
+  "fecha": "04/12/2026 07:27 hrs",
   "total_skus": 684,
-  "exitosos": 596,
+  "exitosos": 597,
   "fallos": [
     {
       "retailer": "alvi",
@@ -169,6 +169,11 @@
       "error": "HTTP 404"
     },
     {
+      "retailer": "jumbo",
+      "sku_interno": "TC-355",
+      "error": "HTTP 404"
+    },
+    {
       "retailer": "acuenta",
       "sku_interno": "TC-134",
       "error": "SKU '309377' no encontrado en Instaleap"
@@ -177,11 +182,6 @@
       "retailer": "acuenta",
       "sku_interno": "TC-137",
       "error": "SKU '4524518' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "acuenta",
-      "sku_interno": "TC-143",
-      "error": "SKU '1020215' no encontrado en Instaleap"
     },
     {
       "retailer": "acuenta",
@@ -217,16 +217,6 @@
       "retailer": "acuenta",
       "sku_interno": "TC-702",
       "error": "SKU '4668478' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "jumbo",
-      "sku_interno": "TC-355",
-      "error": "HTTP 404"
-    },
-    {
-      "retailer": "jumbo",
-      "sku_interno": "TC-652",
-      "error": "HTTP 404"
     },
     {
       "retailer": "centralmayorista",
@@ -315,6 +305,11 @@
     },
     {
       "retailer": "tottus",
+      "sku_interno": "TC-598",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
       "sku_interno": "TC-608",
       "error": "Sin stock"
     },
@@ -326,11 +321,6 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-645",
-      "error": "Sin stock"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-674",
       "error": "Sin stock"
     },
     {
@@ -387,6 +377,11 @@
       "retailer": "unimarc",
       "sku_interno": "TC-618",
       "error": "HTTP 404"
+    },
+    {
+      "retailer": "imanweb",
+      "sku_interno": "TC-521",
+      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
     },
     {
       "retailer": "imanweb",
