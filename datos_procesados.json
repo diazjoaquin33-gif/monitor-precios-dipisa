@@ -21,7 +21,7 @@
     "precio_normal": 12990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-004",
@@ -29,7 +29,7 @@
     "precio_normal": 12990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-006",
@@ -46,7 +46,7 @@
     "precio_normal": 4690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-008",
@@ -54,7 +54,7 @@
     "precio_normal": 4590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-009",
@@ -62,7 +62,7 @@
     "precio_normal": 11990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-010",
@@ -70,7 +70,7 @@
     "precio_normal": 8190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-011",
@@ -86,7 +86,7 @@
     "precio_normal": 5090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-013",
@@ -94,7 +94,7 @@
     "precio_normal": 3090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-014",
@@ -102,7 +102,7 @@
     "precio_normal": 3890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-015",
@@ -110,7 +110,7 @@
     "precio_normal": 5790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-016",
@@ -118,7 +118,7 @@
     "precio_normal": 1740.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-017",
@@ -130,11 +130,11 @@
   },
   {
     "sku_interno": "TC-018",
-    "precio": 1860.0,
+    "precio": 1190.0,
     "precio_normal": 1860.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-019",
@@ -142,7 +142,7 @@
     "precio_normal": 3250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-020",
@@ -166,13 +166,13 @@
     "precio_normal": 2130.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-023",
     "precio": 3474.0,
     "precio_normal": 5790.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -182,7 +182,7 @@
     "precio_normal": 11690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-025",
@@ -198,7 +198,7 @@
     "precio_normal": 1950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-027",
@@ -206,7 +206,7 @@
     "precio_normal": 1740.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-028",
@@ -218,19 +218,19 @@
   },
   {
     "sku_interno": "TC-029",
-    "precio": 1950.0,
+    "precio": 2000.0,
     "precio_normal": 3250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-030",
-    "precio": 8990.0,
+    "precio": 10990.0,
     "precio_normal": 10990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-031",
@@ -238,7 +238,7 @@
     "precio_normal": 1830.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-032",
@@ -252,9 +252,9 @@
     "sku_interno": "TC-033",
     "precio": 1890.0,
     "precio_normal": 2950.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-035",
@@ -262,7 +262,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-036",
@@ -270,7 +270,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-037",
@@ -278,7 +278,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-038",
@@ -286,7 +286,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-039",
@@ -294,7 +294,7 @@
     "precio_normal": 11690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-040",
@@ -302,7 +302,7 @@
     "precio_normal": 14390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-041",
@@ -310,7 +310,7 @@
     "precio_normal": 10890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-042",
@@ -318,7 +318,7 @@
     "precio_normal": 24490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-043",
@@ -326,7 +326,7 @@
     "precio_normal": 7490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-044",
@@ -334,7 +334,7 @@
     "precio_normal": 9890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-045",
@@ -342,7 +342,7 @@
     "precio_normal": 9350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-046",
@@ -350,7 +350,7 @@
     "precio_normal": 7250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-047",
@@ -358,7 +358,7 @@
     "precio_normal": 17800.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-048",
@@ -366,7 +366,7 @@
     "precio_normal": 8150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-049",
@@ -374,7 +374,7 @@
     "precio_normal": 5890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-050",
@@ -382,7 +382,7 @@
     "precio_normal": 15290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-051",
@@ -390,7 +390,7 @@
     "precio_normal": 13290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-052",
@@ -398,7 +398,7 @@
     "precio_normal": 15990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-053",
@@ -406,7 +406,7 @@
     "precio_normal": 9990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-054",
@@ -414,7 +414,7 @@
     "precio_normal": 6650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-055",
@@ -422,7 +422,7 @@
     "precio_normal": 16490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-056",
@@ -430,7 +430,7 @@
     "precio_normal": 4290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-057",
@@ -438,7 +438,7 @@
     "precio_normal": 3150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-058",
@@ -446,7 +446,7 @@
     "precio_normal": 7550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-059",
@@ -454,7 +454,7 @@
     "precio_normal": 6090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-060",
@@ -462,7 +462,7 @@
     "precio_normal": 18590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-061",
@@ -470,7 +470,7 @@
     "precio_normal": 8190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-062",
@@ -478,7 +478,7 @@
     "precio_normal": 5250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-063",
@@ -486,7 +486,7 @@
     "precio_normal": 2950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-064",
@@ -494,7 +494,7 @@
     "precio_normal": 16890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-065",
@@ -502,7 +502,7 @@
     "precio_normal": 1850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-066",
@@ -510,7 +510,7 @@
     "precio_normal": 3290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-067",
@@ -518,7 +518,7 @@
     "precio_normal": 6990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-068",
@@ -526,7 +526,7 @@
     "precio_normal": 11990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-069",
@@ -534,7 +534,7 @@
     "precio_normal": 13990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-070",
@@ -542,7 +542,7 @@
     "precio_normal": 14180.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-071",
@@ -550,7 +550,7 @@
     "precio_normal": 7890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-072",
@@ -558,7 +558,7 @@
     "precio_normal": 8990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-073",
@@ -566,7 +566,7 @@
     "precio_normal": 6990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-074",
@@ -582,7 +582,7 @@
     "precio_normal": 1590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-076",
@@ -590,7 +590,7 @@
     "precio_normal": 15690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-077",
@@ -598,7 +598,7 @@
     "precio_normal": 12590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-078",
@@ -606,7 +606,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-079",
@@ -614,7 +614,7 @@
     "precio_normal": 11750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-080",
@@ -622,7 +622,7 @@
     "precio_normal": 12790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-081",
@@ -630,7 +630,7 @@
     "precio_normal": 7490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-082",
@@ -638,7 +638,7 @@
     "precio_normal": 20990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-083",
@@ -646,7 +646,7 @@
     "precio_normal": 13290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-084",
@@ -654,7 +654,7 @@
     "precio_normal": 20550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-085",
@@ -670,7 +670,7 @@
     "precio_normal": 9750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-087",
@@ -678,7 +678,7 @@
     "precio_normal": 8750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-088",
@@ -686,7 +686,7 @@
     "precio_normal": 5990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-089",
@@ -694,7 +694,7 @@
     "precio_normal": 11290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-090",
@@ -702,7 +702,7 @@
     "precio_normal": 10790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-091",
@@ -710,7 +710,7 @@
     "precio_normal": 3490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-092",
@@ -718,7 +718,7 @@
     "precio_normal": 3690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-093",
@@ -726,7 +726,7 @@
     "precio_normal": 6890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-094",
@@ -734,7 +734,7 @@
     "precio_normal": 9990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-095",
@@ -742,7 +742,7 @@
     "precio_normal": 17250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-096",
@@ -758,7 +758,7 @@
     "precio_normal": 3850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-098",
@@ -766,7 +766,7 @@
     "precio_normal": 3290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-099",
@@ -774,7 +774,7 @@
     "precio_normal": 13990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-100",
@@ -782,7 +782,7 @@
     "precio_normal": 4990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-101",
@@ -790,15 +790,15 @@
     "precio_normal": 13150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-102",
-    "precio": 7014.0,
+    "precio": 7990.0,
     "precio_normal": 11690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-103",
@@ -806,15 +806,15 @@
     "precio_normal": 13350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-104",
-    "precio": 3490.0,
+    "precio": 4990.0,
     "precio_normal": 4990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-105",
@@ -830,7 +830,7 @@
     "precio_normal": 10590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-107",
@@ -838,7 +838,7 @@
     "precio_normal": 19290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-108",
@@ -854,7 +854,7 @@
     "precio_normal": 5190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-110",
@@ -862,23 +862,23 @@
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-111",
-    "precio": 10194.0,
+    "precio": 13990.0,
     "precio_normal": 16990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-112",
     "precio": 16590.0,
     "precio_normal": 16590.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-113",
@@ -892,9 +892,9 @@
     "sku_interno": "TC-114",
     "precio": 10990.0,
     "precio_normal": 15390.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-115",
@@ -902,13 +902,13 @@
     "precio_normal": 1690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-116",
     "precio": 3990.0,
     "precio_normal": 3990.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -918,7 +918,7 @@
     "precio_normal": 6490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-118",
@@ -926,15 +926,15 @@
     "precio_normal": 7490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-119",
     "precio": 12990.0,
     "precio_normal": 20990.0,
-    "estado": "⚠️ Últ. precio (07/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "07/12/2026 10:33 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-120",
@@ -946,19 +946,19 @@
   },
   {
     "sku_interno": "TC-121",
-    "precio": 10014.0,
+    "precio": 11990.0,
     "precio_normal": 16690.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-122",
-    "precio": 7950.0,
+    "precio": 9990.0,
     "precio_normal": 13250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-123",
@@ -982,7 +982,7 @@
     "precio_normal": 4990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-126",
@@ -990,7 +990,7 @@
     "precio_normal": 10750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-127",
@@ -1006,7 +1006,7 @@
     "precio_normal": 6550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-129",
@@ -1022,7 +1022,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-131",
@@ -1030,7 +1030,7 @@
     "precio_normal": 12950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-132",
@@ -1038,7 +1038,7 @@
     "precio_normal": 9590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-133",
@@ -1046,7 +1046,7 @@
     "precio_normal": 9990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-134",
@@ -1062,7 +1062,7 @@
     "precio_normal": 11690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-136",
@@ -1070,7 +1070,7 @@
     "precio_normal": 10990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-137",
@@ -1086,7 +1086,7 @@
     "precio_normal": 8990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-139",
@@ -1094,7 +1094,7 @@
     "precio_normal": 8990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-140",
@@ -1102,7 +1102,7 @@
     "precio_normal": 9790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-141",
@@ -1110,7 +1110,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-142",
@@ -1118,7 +1118,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-143",
@@ -1126,7 +1126,7 @@
     "precio_normal": 8990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-144",
@@ -1134,7 +1134,7 @@
     "precio_normal": 7990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-166",
@@ -1143,7 +1143,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1090.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-167",
@@ -1160,7 +1160,7 @@
     "precio_normal": 1390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-169",
@@ -1169,7 +1169,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 10790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-170",
@@ -1178,7 +1178,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1850.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-171",
@@ -1187,7 +1187,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 860.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-172",
@@ -1195,7 +1195,7 @@
     "precio_normal": 2650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-173",
@@ -1204,7 +1204,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 10490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-174",
@@ -1213,7 +1213,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 6050.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-175",
@@ -1230,7 +1230,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 6990.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-177",
@@ -1239,7 +1239,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 5390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-178",
@@ -1248,7 +1248,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3950.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-179",
@@ -1257,7 +1257,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-180",
@@ -1266,7 +1266,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-181",
@@ -1275,7 +1275,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1470.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-182",
@@ -1284,7 +1284,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1290.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-183",
@@ -1293,7 +1293,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1620.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-184",
@@ -1302,7 +1302,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3930.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-185",
@@ -1311,7 +1311,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 8990.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-186",
@@ -1320,7 +1320,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-187",
@@ -1329,7 +1329,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 4840.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-188",
@@ -1338,7 +1338,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 7190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-189",
@@ -1347,7 +1347,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1870.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-190",
@@ -1355,7 +1355,7 @@
     "precio_normal": 1260.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-191",
@@ -1363,7 +1363,7 @@
     "precio_normal": 1750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-192",
@@ -1372,7 +1372,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 4950.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-193",
@@ -1381,7 +1381,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 890.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-194",
@@ -1399,7 +1399,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 10490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-196",
@@ -1408,7 +1408,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 8900.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-197",
@@ -1416,7 +1416,7 @@
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-198",
@@ -1424,7 +1424,7 @@
     "precio_normal": 1490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-199",
@@ -1432,7 +1432,7 @@
     "precio_normal": 3750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-200",
@@ -1440,7 +1440,7 @@
     "precio_normal": 3990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-201",
@@ -1448,15 +1448,15 @@
     "precio_normal": 2690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-202",
-    "precio": 4650.0,
-    "precio_normal": 4650.0,
+    "precio": 4050.0,
+    "precio_normal": 4050.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-203",
@@ -1464,7 +1464,7 @@
     "precio_normal": 4290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-204",
@@ -1472,7 +1472,7 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-205",
@@ -1480,7 +1480,7 @@
     "precio_normal": 6750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-206",
@@ -1488,7 +1488,7 @@
     "precio_normal": 8890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-207",
@@ -1496,7 +1496,7 @@
     "precio_normal": 2150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-208",
@@ -1504,7 +1504,7 @@
     "precio_normal": 6090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-209",
@@ -1512,7 +1512,7 @@
     "precio_normal": 3790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-210",
@@ -1520,7 +1520,7 @@
     "precio_normal": 2450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-211",
@@ -1528,7 +1528,7 @@
     "precio_normal": 4090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-212",
@@ -1536,7 +1536,7 @@
     "precio_normal": 4090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-213",
@@ -1544,7 +1544,7 @@
     "precio_normal": 6590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-214",
@@ -1552,7 +1552,7 @@
     "precio_normal": 4850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-215",
@@ -1560,7 +1560,7 @@
     "precio_normal": 1690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-216",
@@ -1568,7 +1568,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-217",
@@ -1576,7 +1576,7 @@
     "precio_normal": 5350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-218",
@@ -1592,15 +1592,15 @@
     "precio_normal": 3750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-220",
-    "precio": 4230.0,
+    "precio": 2750.0,
     "precio_normal": 4230.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-221",
@@ -1608,7 +1608,7 @@
     "precio_normal": 3790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-222",
@@ -1616,7 +1616,7 @@
     "precio_normal": 6490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-223",
@@ -1624,23 +1624,23 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-224",
-    "precio": 3990.0,
+    "precio": 3790.0,
     "precio_normal": 4990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-225",
-    "precio": 1950.0,
+    "precio": 1684.0,
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-226",
@@ -1648,7 +1648,7 @@
     "precio_normal": 8890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-227",
@@ -1656,7 +1656,7 @@
     "precio_normal": 4250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-228",
@@ -1664,23 +1664,23 @@
     "precio_normal": 2690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-229",
-    "precio": 4290.0,
+    "precio": 2789.0,
     "precio_normal": 4290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-230",
-    "precio": 5000.0,
+    "precio": 3250.0,
     "precio_normal": 5000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-231",
@@ -1688,15 +1688,15 @@
     "precio_normal": 3650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-232",
-    "precio": 1690.0,
+    "precio": 1638.0,
     "precio_normal": 2520.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-233",
@@ -1704,15 +1704,15 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-234",
-    "precio": 2990.0,
+    "precio": 2854.0,
     "precio_normal": 4390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-235",
@@ -1720,7 +1720,7 @@
     "precio_normal": 3790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-236",
@@ -1728,15 +1728,15 @@
     "precio_normal": 2770.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-237",
-    "precio": 1950.0,
+    "precio": 1268.0,
     "precio_normal": 1950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-238",
@@ -1744,7 +1744,7 @@
     "precio_normal": 5290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-239",
@@ -1752,15 +1752,15 @@
     "precio_normal": 1090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-240",
     "precio": 1690.0,
     "precio_normal": 1880.0,
-    "estado": "⚠️ Últ. precio (06/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "06/12/2026 23:04 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-241",
@@ -1768,7 +1768,7 @@
     "precio_normal": 4190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-242",
@@ -1776,7 +1776,7 @@
     "precio_normal": 1850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-243",
@@ -1784,15 +1784,15 @@
     "precio_normal": 4980.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-244",
-    "precio": 1950.0,
+    "precio": 1530.0,
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-245",
@@ -1800,7 +1800,7 @@
     "precio_normal": 2680.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-246",
@@ -1808,7 +1808,7 @@
     "precio_normal": 1560.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-247",
@@ -1816,7 +1816,7 @@
     "precio_normal": 3690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-248",
@@ -1824,7 +1824,7 @@
     "precio_normal": 4190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-249",
@@ -1832,7 +1832,7 @@
     "precio_normal": 4890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-250",
@@ -1840,7 +1840,7 @@
     "precio_normal": 4290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-251",
@@ -1848,7 +1848,7 @@
     "precio_normal": 3750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-252",
@@ -1864,7 +1864,7 @@
     "precio_normal": 6590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-254",
@@ -1872,7 +1872,7 @@
     "precio_normal": 2740.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-255",
@@ -1880,7 +1880,7 @@
     "precio_normal": 3590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-256",
@@ -1888,7 +1888,7 @@
     "precio_normal": 1090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-257",
@@ -1896,7 +1896,7 @@
     "precio_normal": 1690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-258",
@@ -1932,11 +1932,11 @@
   },
   {
     "sku_interno": "TC-262",
-    "precio": 3690.0,
+    "precio": 2874.0,
     "precio_normal": 4790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-263",
@@ -1950,17 +1950,17 @@
     "sku_interno": "TC-264",
     "precio": 3000.0,
     "precio_normal": 4190.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-265",
-    "precio": 2274.0,
+    "precio": 3650.0,
     "precio_normal": 3790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-266",
@@ -1972,11 +1972,11 @@
   },
   {
     "sku_interno": "TC-267",
-    "precio": 2250.0,
+    "precio": 2990.0,
     "precio_normal": 3750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-268",
@@ -1984,7 +1984,7 @@
     "precio_normal": 2050.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-269",
@@ -1992,13 +1992,13 @@
     "precio_normal": 3790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-270",
     "precio": 1490.0,
     "precio_normal": 1490.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -2008,23 +2008,23 @@
     "precio_normal": 3450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-272",
-    "precio": 2910.0,
+    "precio": 3490.0,
     "precio_normal": 4850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-273",
-    "precio": 3834.0,
+    "precio": 4890.0,
     "precio_normal": 6390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-274",
@@ -2032,7 +2032,7 @@
     "precio_normal": 5890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-275",
@@ -2040,7 +2040,7 @@
     "precio_normal": 3990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-276",
@@ -2048,39 +2048,39 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-277",
-    "precio": 1554.0,
+    "precio": 1950.0,
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-278",
-    "precio": 1470.0,
+    "precio": 1890.0,
     "precio_normal": 2450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-279",
-    "precio": 5274.0,
+    "precio": 6490.0,
     "precio_normal": 8790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-280",
-    "precio": 2454.0,
+    "precio": 4090.0,
     "precio_normal": 4090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-281",
@@ -2092,11 +2092,11 @@
   },
   {
     "sku_interno": "TC-282",
-    "precio": 2634.0,
+    "precio": 2990.0,
     "precio_normal": 4390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-283",
@@ -2112,7 +2112,7 @@
     "precio_normal": 1490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-285",
@@ -2120,7 +2120,7 @@
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-286",
@@ -2129,7 +2129,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1100.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-287",
@@ -2138,7 +2138,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1550.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-288",
@@ -2147,7 +2147,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1120.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-289",
@@ -2156,7 +2156,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1870.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-290",
@@ -2165,7 +2165,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1900.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-291",
@@ -2174,7 +2174,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1170.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-292",
@@ -2183,7 +2183,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2050.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-293",
@@ -2192,7 +2192,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-294",
@@ -2201,7 +2201,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2950.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-295",
@@ -2210,7 +2210,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2950.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-296",
@@ -2219,7 +2219,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-297",
@@ -2227,7 +2227,7 @@
     "precio_normal": 4190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-298",
@@ -2235,7 +2235,7 @@
     "precio_normal": 1320.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-299",
@@ -2244,7 +2244,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 870.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-300",
@@ -2253,7 +2253,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-301",
@@ -2261,7 +2261,7 @@
     "precio_normal": 2960.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-302",
@@ -2279,7 +2279,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1500.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-304",
@@ -2288,7 +2288,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 600.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-305",
@@ -2305,7 +2305,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 4350.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-307",
@@ -2322,7 +2322,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1550.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-309",
@@ -2330,7 +2330,7 @@
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-310",
@@ -2346,7 +2346,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-312",
@@ -2354,7 +2354,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-313",
@@ -2362,7 +2362,7 @@
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-314",
@@ -2370,7 +2370,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-315",
@@ -2378,7 +2378,7 @@
     "precio_normal": 1090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-316",
@@ -2394,7 +2394,7 @@
     "precio_normal": 3650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-318",
@@ -2418,7 +2418,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-321",
@@ -2426,7 +2426,7 @@
     "precio_normal": 2950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-322",
@@ -2450,7 +2450,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-325",
@@ -2458,7 +2458,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-326",
@@ -2466,7 +2466,7 @@
     "precio_normal": 3000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-327",
@@ -2474,7 +2474,7 @@
     "precio_normal": 1390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-328",
@@ -2482,7 +2482,7 @@
     "precio_normal": 2250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-329",
@@ -2490,7 +2490,7 @@
     "precio_normal": 2350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-330",
@@ -2498,7 +2498,7 @@
     "precio_normal": 1150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-331",
@@ -2506,7 +2506,7 @@
     "precio_normal": 440.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-332",
@@ -2514,7 +2514,7 @@
     "precio_normal": 1190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-333",
@@ -2522,7 +2522,7 @@
     "precio_normal": 1990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-334",
@@ -2530,7 +2530,7 @@
     "precio_normal": 2950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-335",
@@ -2538,15 +2538,15 @@
     "precio_normal": 2650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-336",
-    "precio": 3850.0,
-    "precio_normal": 3850.0,
+    "precio": 3450.0,
+    "precio_normal": 3450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-337",
@@ -2554,7 +2554,7 @@
     "precio_normal": 770.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-338",
@@ -2562,7 +2562,7 @@
     "precio_normal": 470.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-339",
@@ -2570,7 +2570,7 @@
     "precio_normal": 4250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-340",
@@ -2578,7 +2578,7 @@
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-341",
@@ -2586,7 +2586,7 @@
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-342",
@@ -2594,7 +2594,7 @@
     "precio_normal": 2150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-343",
@@ -2602,7 +2602,7 @@
     "precio_normal": 2850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-344",
@@ -2610,7 +2610,7 @@
     "precio_normal": 400.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-345",
@@ -2618,7 +2618,7 @@
     "precio_normal": 3290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-346",
@@ -2626,7 +2626,7 @@
     "precio_normal": 3950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-347",
@@ -2634,23 +2634,23 @@
     "precio_normal": 1790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-348",
-    "precio": 2450.0,
+    "precio": 1593.0,
     "precio_normal": 2450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-349",
-    "precio": 990.0,
+    "precio": 878.0,
     "precio_normal": 1350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-350",
@@ -2658,7 +2658,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-351",
@@ -2666,7 +2666,7 @@
     "precio_normal": 2550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-352",
@@ -2674,7 +2674,7 @@
     "precio_normal": 730.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-353",
@@ -2682,7 +2682,7 @@
     "precio_normal": 2090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-354",
@@ -2690,7 +2690,7 @@
     "precio_normal": 2850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-355",
@@ -2702,11 +2702,11 @@
   },
   {
     "sku_interno": "TC-356",
-    "precio": 3050.0,
+    "precio": 1983.0,
     "precio_normal": 3050.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-357",
@@ -2714,7 +2714,7 @@
     "precio_normal": 2390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-358",
@@ -2722,15 +2722,15 @@
     "precio_normal": 360.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-359",
-    "precio": 440.0,
+    "precio": 286.0,
     "precio_normal": 440.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-360",
@@ -2738,7 +2738,7 @@
     "precio_normal": 1920.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-361",
@@ -2746,7 +2746,7 @@
     "precio_normal": 2450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-362",
@@ -2754,7 +2754,7 @@
     "precio_normal": 2450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-363",
@@ -2762,7 +2762,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-364",
@@ -2770,7 +2770,7 @@
     "precio_normal": 510.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-365",
@@ -2778,7 +2778,7 @@
     "precio_normal": 1350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-366",
@@ -2786,7 +2786,7 @@
     "precio_normal": 3290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-367",
@@ -2794,7 +2794,7 @@
     "precio_normal": 1830.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-368",
@@ -2802,7 +2802,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-369",
@@ -2810,13 +2810,13 @@
     "precio_normal": 410.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-370",
     "precio": 670.0,
     "precio_normal": 670.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -2826,7 +2826,7 @@
     "precio_normal": 540.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-372",
@@ -2834,39 +2834,39 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-373",
-    "precio": 1673.0,
+    "precio": 2390.0,
     "precio_normal": 2390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-374",
-    "precio": 1085.0,
+    "precio": 1550.0,
     "precio_normal": 1550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-375",
-    "precio": 1393.0,
+    "precio": 1990.0,
     "precio_normal": 1990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-376",
-    "precio": 343.0,
+    "precio": 490.0,
     "precio_normal": 490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-377",
@@ -2874,7 +2874,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-378",
@@ -2882,7 +2882,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-379",
@@ -2890,7 +2890,7 @@
     "precio_normal": 3650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-380",
@@ -2898,7 +2898,7 @@
     "precio_normal": 1450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-381",
@@ -2906,7 +2906,7 @@
     "precio_normal": 2080.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-382",
@@ -2914,7 +2914,7 @@
     "precio_normal": 1330.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-383",
@@ -2922,7 +2922,7 @@
     "precio_normal": 410.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-384",
@@ -2930,7 +2930,7 @@
     "precio_normal": 350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-385",
@@ -2938,7 +2938,7 @@
     "precio_normal": 3450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-387",
@@ -2946,7 +2946,7 @@
     "precio_normal": 500.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-388",
@@ -2954,7 +2954,7 @@
     "precio_normal": 1920.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-389",
@@ -2962,7 +2962,7 @@
     "precio_normal": 400.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-390",
@@ -2970,7 +2970,7 @@
     "precio_normal": 700.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-391",
@@ -2978,7 +2978,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-392",
@@ -2986,7 +2986,7 @@
     "precio_normal": 2350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-393",
@@ -3011,7 +3011,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-397",
@@ -3020,7 +3020,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-398",
@@ -3029,7 +3029,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-399",
@@ -3038,7 +3038,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1590.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-400",
@@ -3047,7 +3047,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 850.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-401",
@@ -3055,7 +3055,7 @@
     "precio_normal": 1630.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-402",
@@ -3063,7 +3063,7 @@
     "precio_normal": 1690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-403",
@@ -3072,7 +3072,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 220.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-404",
@@ -3089,7 +3089,7 @@
     "precio_normal": 700.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-406",
@@ -3097,7 +3097,7 @@
     "precio_normal": 2740.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-407",
@@ -3106,7 +3106,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-408",
@@ -3115,7 +3115,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1550.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-409",
@@ -3124,7 +3124,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-410",
@@ -3132,7 +3132,7 @@
     "precio_normal": 3590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-411",
@@ -3140,7 +3140,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-412",
@@ -3148,7 +3148,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-413",
@@ -3156,7 +3156,7 @@
     "precio_normal": 790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-414",
@@ -3164,7 +3164,7 @@
     "precio_normal": 2090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-415",
@@ -3172,7 +3172,7 @@
     "precio_normal": 1490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-416",
@@ -3180,7 +3180,7 @@
     "precio_normal": 290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-417",
@@ -3188,7 +3188,7 @@
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-418",
@@ -3196,7 +3196,7 @@
     "precio_normal": 2990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-419",
@@ -3204,7 +3204,7 @@
     "precio_normal": 490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-420",
@@ -3212,7 +3212,7 @@
     "precio_normal": 11880.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-421",
@@ -3220,7 +3220,7 @@
     "precio_normal": 14520.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-422",
@@ -3236,7 +3236,7 @@
     "precio_normal": 19520.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-424",
@@ -3244,7 +3244,7 @@
     "precio_normal": 11880.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-425",
@@ -3260,7 +3260,7 @@
     "precio_normal": 19040.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-427",
@@ -3268,7 +3268,7 @@
     "precio_normal": 17040.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-428",
@@ -3276,7 +3276,7 @@
     "precio_normal": 8760.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-429",
@@ -3284,7 +3284,7 @@
     "precio_normal": 9960.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-430",
@@ -3292,7 +3292,7 @@
     "precio_normal": 15040.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-431",
@@ -3300,7 +3300,7 @@
     "precio_normal": 13520.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-432",
@@ -3308,7 +3308,7 @@
     "precio_normal": 20000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-433",
@@ -3316,7 +3316,7 @@
     "precio_normal": 8800.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-434",
@@ -3324,7 +3324,7 @@
     "precio_normal": 15920.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-435",
@@ -3332,7 +3332,7 @@
     "precio_normal": 11920.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-436",
@@ -3340,7 +3340,7 @@
     "precio_normal": 3830.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-437",
@@ -3348,7 +3348,7 @@
     "precio_normal": 8590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-438",
@@ -3356,7 +3356,7 @@
     "precio_normal": 10970.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-439",
@@ -3364,7 +3364,7 @@
     "precio_normal": 14160.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-440",
@@ -3372,7 +3372,7 @@
     "precio_normal": 18400.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-441",
@@ -3380,7 +3380,7 @@
     "precio_normal": 6200.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-442",
@@ -3388,7 +3388,7 @@
     "precio_normal": 14100.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-443",
@@ -3396,7 +3396,7 @@
     "precio_normal": 19400.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-444",
@@ -3404,7 +3404,7 @@
     "precio_normal": 14160.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-445",
@@ -3412,7 +3412,7 @@
     "precio_normal": 11700.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-446",
@@ -3420,7 +3420,7 @@
     "precio_normal": 5790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-447",
@@ -3428,7 +3428,7 @@
     "precio_normal": 5050.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-448",
@@ -3436,7 +3436,7 @@
     "precio_normal": 17600.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-449",
@@ -3444,7 +3444,7 @@
     "precio_normal": 11280.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-450",
@@ -3452,7 +3452,7 @@
     "precio_normal": 13440.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-451",
@@ -3460,7 +3460,7 @@
     "precio_normal": 11440.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-452",
@@ -3468,7 +3468,7 @@
     "precio_normal": 8990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-453",
@@ -3476,7 +3476,7 @@
     "precio_normal": 1850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-454",
@@ -3492,7 +3492,7 @@
     "precio_normal": 189.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-456",
@@ -3500,7 +3500,7 @@
     "precio_normal": 335.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-457",
@@ -3516,7 +3516,7 @@
     "precio_normal": 6990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-459",
@@ -3524,7 +3524,7 @@
     "precio_normal": 790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-460",
@@ -3532,7 +3532,7 @@
     "precio_normal": 220.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-461",
@@ -3540,7 +3540,7 @@
     "precio_normal": 300.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-462",
@@ -3548,7 +3548,7 @@
     "precio_normal": 850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-463",
@@ -3556,7 +3556,7 @@
     "precio_normal": 1190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-464",
@@ -3565,7 +3565,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-465",
@@ -3583,16 +3583,16 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-467",
-    "precio": 1490.0,
-    "precio_normal": 1490.0,
+    "precio": 1590.0,
+    "precio_normal": 1590.0,
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1290.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-468",
@@ -3601,7 +3601,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1500.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-469",
@@ -3610,7 +3610,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1690.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-470",
@@ -3619,7 +3619,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1090.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-471",
@@ -3628,7 +3628,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2190.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-472",
@@ -3636,8 +3636,8 @@
     "precio_normal": 1150.0,
     "estado": "Disponible",
     "error": null,
-    "precio_socio2": 1000.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "precio_socio2": 1050.0,
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-473",
@@ -3646,7 +3646,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 890.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-474",
@@ -3655,7 +3655,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 5990.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-475",
@@ -3664,7 +3664,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1850.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-476",
@@ -3681,15 +3681,16 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2290.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-478",
-    "precio": 1990.0,
+    "precio": 2590.0,
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "precio_socio2": 2240.0,
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-479",
@@ -3698,7 +3699,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1090.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-480",
@@ -3707,7 +3708,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1350.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-481",
@@ -3716,15 +3717,16 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-482",
-    "precio": 1000.0,
+    "precio": 1190.0,
     "precio_normal": 1190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "precio_socio2": 990.0,
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-483",
@@ -3733,7 +3735,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-484",
@@ -3742,7 +3744,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2690.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-485",
@@ -3751,7 +3753,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-486",
@@ -3760,7 +3762,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1790.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-487",
@@ -3769,15 +3771,16 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-488",
-    "precio": 1290.0,
+    "precio": 1590.0,
     "precio_normal": 1590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "precio_socio2": 1420.0,
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-489",
@@ -3786,7 +3789,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 500.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-490",
@@ -3795,7 +3798,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 260.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-491",
@@ -3804,7 +3807,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1350.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-492",
@@ -3813,7 +3816,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1550.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-493",
@@ -3822,7 +3825,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1730.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-495",
@@ -3830,7 +3833,7 @@
     "precio_normal": 13793.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-496",
@@ -3838,7 +3841,7 @@
     "precio_normal": 12474.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-497",
@@ -3846,7 +3849,7 @@
     "precio_normal": 9984.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-498",
@@ -3854,7 +3857,7 @@
     "precio_normal": 23220.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-499",
@@ -3862,7 +3865,7 @@
     "precio_normal": 16627.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-500",
@@ -3870,7 +3873,7 @@
     "precio_normal": 10812.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-501",
@@ -3878,7 +3881,7 @@
     "precio_normal": 13902.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-502",
@@ -3886,7 +3889,7 @@
     "precio_normal": 11291.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-503",
@@ -3894,7 +3897,7 @@
     "precio_normal": 10067.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-504",
@@ -3902,7 +3905,7 @@
     "precio_normal": 16628.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-505",
@@ -3910,7 +3913,7 @@
     "precio_normal": 18130.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-506",
@@ -3918,7 +3921,7 @@
     "precio_normal": 21389.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-507",
@@ -3926,7 +3929,7 @@
     "precio_normal": 18706.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-508",
@@ -3934,7 +3937,7 @@
     "precio_normal": 18738.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-509",
@@ -3942,7 +3945,7 @@
     "precio_normal": 8738.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-510",
@@ -3950,7 +3953,7 @@
     "precio_normal": 8251.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-511",
@@ -3958,7 +3961,7 @@
     "precio_normal": 25239.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-512",
@@ -3966,7 +3969,7 @@
     "precio_normal": 8957.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-513",
@@ -3974,7 +3977,7 @@
     "precio_normal": 1122.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-514",
@@ -3982,7 +3985,7 @@
     "precio_normal": 10294.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-515",
@@ -3990,7 +3993,7 @@
     "precio_normal": 11380.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-516",
@@ -3998,7 +4001,7 @@
     "precio_normal": 17139.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-517",
@@ -4006,7 +4009,7 @@
     "precio_normal": 18654.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-518",
@@ -4014,7 +4017,7 @@
     "precio_normal": 8947.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-519",
@@ -4022,7 +4025,7 @@
     "precio_normal": 1030.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-520",
@@ -4030,7 +4033,7 @@
     "precio_normal": 8613.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-521",
@@ -4038,7 +4041,7 @@
     "precio_normal": 964.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-522",
@@ -4046,7 +4049,7 @@
     "precio_normal": 13627.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-523",
@@ -4054,7 +4057,7 @@
     "precio_normal": 7687.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-524",
@@ -4062,7 +4065,7 @@
     "precio_normal": 10646.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-525",
@@ -4070,7 +4073,7 @@
     "precio_normal": 9223.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-526",
@@ -4078,7 +4081,7 @@
     "precio_normal": 12512.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-527",
@@ -4086,7 +4089,7 @@
     "precio_normal": 14486.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-528",
@@ -4094,7 +4097,7 @@
     "precio_normal": 20361.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-529",
@@ -4102,7 +4105,7 @@
     "precio_normal": 10669.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-530",
@@ -4110,7 +4113,7 @@
     "precio_normal": 6458.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-531",
@@ -4118,7 +4121,7 @@
     "precio_normal": 13517.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-532",
@@ -4126,7 +4129,7 @@
     "precio_normal": 6833.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-533",
@@ -4134,7 +4137,7 @@
     "precio_normal": 11508.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-534",
@@ -4150,7 +4153,7 @@
     "precio_normal": 16907.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-536",
@@ -4158,7 +4161,7 @@
     "precio_normal": 19003.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-537",
@@ -4166,7 +4169,7 @@
     "precio_normal": 19937.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-538",
@@ -4174,7 +4177,7 @@
     "precio_normal": 15598.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-539",
@@ -4182,7 +4185,7 @@
     "precio_normal": 4032.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-540",
@@ -4190,7 +4193,7 @@
     "precio_normal": 7594.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-541",
@@ -4198,7 +4201,7 @@
     "precio_normal": 11304.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-542",
@@ -4206,7 +4209,7 @@
     "precio_normal": 9533.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-543",
@@ -4214,7 +4217,7 @@
     "precio_normal": 6083.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-544",
@@ -4222,7 +4225,7 @@
     "precio_normal": 23008.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-545",
@@ -4230,7 +4233,7 @@
     "precio_normal": 5387.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-546",
@@ -4262,7 +4265,7 @@
     "precio_normal": 2796.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-551",
@@ -4270,7 +4273,7 @@
     "precio_normal": 10060.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-553",
@@ -4302,7 +4305,7 @@
     "precio_normal": 19621.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-557",
@@ -4310,7 +4313,7 @@
     "precio_normal": 227.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-558",
@@ -4318,7 +4321,7 @@
     "precio_normal": 961.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-559",
@@ -4334,7 +4337,7 @@
     "precio_normal": 232.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-561",
@@ -4342,7 +4345,7 @@
     "precio_normal": 3381.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-562",
@@ -4350,7 +4353,7 @@
     "precio_normal": 1434.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-563",
@@ -4390,7 +4393,7 @@
     "precio_normal": 3090.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-569",
@@ -4406,7 +4409,7 @@
     "precio_normal": 2990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-571",
@@ -4414,13 +4417,13 @@
     "precio_normal": 11790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-572",
     "precio": 2650.0,
     "precio_normal": 2650.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -4438,7 +4441,7 @@
     "precio_normal": 2420.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-575",
@@ -4446,7 +4449,7 @@
     "precio_normal": 2290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-576",
@@ -4454,7 +4457,7 @@
     "precio_normal": 2590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-577",
@@ -4462,7 +4465,7 @@
     "precio_normal": 1550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-578",
@@ -4470,7 +4473,7 @@
     "precio_normal": 1550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-579",
@@ -4478,7 +4481,7 @@
     "precio_normal": 1500.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-580",
@@ -4486,7 +4489,7 @@
     "precio_normal": 1590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-581",
@@ -4494,7 +4497,7 @@
     "precio_normal": 4350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-582",
@@ -4502,7 +4505,7 @@
     "precio_normal": 1750.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-583",
@@ -4510,7 +4513,7 @@
     "precio_normal": 4290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-584",
@@ -4518,23 +4521,23 @@
     "precio_normal": 1650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-585",
     "precio": 2000.0,
     "precio_normal": 4290.0,
-    "estado": "⚠️ Últ. precio (07/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "07/12/2026 10:33 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-586",
     "precio": 1000.0,
     "precio_normal": 1690.0,
-    "estado": "⚠️ Últ. precio (04/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "04/12/2026 07:27 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-587",
@@ -4542,7 +4545,7 @@
     "precio_normal": 4350.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-588",
@@ -4550,7 +4553,7 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-589",
@@ -4558,7 +4561,7 @@
     "precio_normal": 1850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-590",
@@ -4566,7 +4569,7 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-591",
@@ -4574,15 +4577,15 @@
     "precio_normal": 1590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-593",
     "precio": 4650.0,
     "precio_normal": 4650.0,
-    "estado": "⚠️ Últ. precio (07/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "07/12/2026 10:33 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-594",
@@ -4606,7 +4609,7 @@
     "precio_normal": 1710.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-597",
@@ -4614,7 +4617,7 @@
     "precio_normal": 1650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-598",
@@ -4630,7 +4633,7 @@
     "precio_normal": 1690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-600",
@@ -4638,13 +4641,13 @@
     "precio_normal": 2490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-601",
     "precio": 1990.0,
     "precio_normal": 2490.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -4654,7 +4657,7 @@
     "precio_normal": 3430.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-603",
@@ -4662,7 +4665,7 @@
     "precio_normal": 3390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-604",
@@ -4670,7 +4673,7 @@
     "precio_normal": 3190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-605",
@@ -4678,7 +4681,7 @@
     "precio_normal": 3550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-606",
@@ -4686,7 +4689,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-607",
@@ -4718,7 +4721,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-611",
@@ -4742,7 +4745,7 @@
     "precio_normal": 4250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-614",
@@ -4750,7 +4753,7 @@
     "precio_normal": 8690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-615",
@@ -4774,7 +4777,7 @@
     "precio_normal": 4590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-618",
@@ -4790,7 +4793,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-620",
@@ -4798,7 +4801,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-621",
@@ -4806,7 +4809,7 @@
     "precio_normal": 2990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-622",
@@ -4814,7 +4817,7 @@
     "precio_normal": 2990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-623",
@@ -4822,7 +4825,7 @@
     "precio_normal": 3050.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-624",
@@ -4830,7 +4833,7 @@
     "precio_normal": 2990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-625",
@@ -4838,7 +4841,7 @@
     "precio_normal": 2850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-626",
@@ -4846,7 +4849,7 @@
     "precio_normal": 2850.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-627",
@@ -4854,7 +4857,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-628",
@@ -4862,7 +4865,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-629",
@@ -4870,15 +4873,15 @@
     "precio_normal": 1980.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-630",
-    "precio": 3550.0,
-    "precio_normal": 3550.0,
+    "precio": 2950.0,
+    "precio_normal": 2950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-631",
@@ -4886,7 +4889,7 @@
     "precio_normal": 3650.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-632",
@@ -4894,7 +4897,7 @@
     "precio_normal": 3590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-633",
@@ -4902,7 +4905,7 @@
     "precio_normal": 3290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-634",
@@ -4910,7 +4913,7 @@
     "precio_normal": 3590.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-635",
@@ -4918,7 +4921,7 @@
     "precio_normal": 3430.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-636",
@@ -4926,7 +4929,7 @@
     "precio_normal": 3390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-637",
@@ -4934,7 +4937,7 @@
     "precio_normal": 2150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-638",
@@ -4942,15 +4945,15 @@
     "precio_normal": 2260.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-639",
     "precio": 2150.0,
     "precio_normal": 2150.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-640",
@@ -4958,7 +4961,7 @@
     "precio_normal": 3390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-641",
@@ -4966,7 +4969,7 @@
     "precio_normal": 1820.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-642",
@@ -4974,7 +4977,7 @@
     "precio_normal": 3390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-643",
@@ -4990,15 +4993,15 @@
     "precio_normal": 3250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-645",
     "precio": 1700.0,
     "precio_normal": 1700.0,
-    "estado": "⚠️ Últ. precio (18/11/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "18/11/2026 23:02 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-646",
@@ -5006,7 +5009,7 @@
     "precio_normal": 3550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-647",
@@ -5014,7 +5017,7 @@
     "precio_normal": 8950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-648",
@@ -5022,7 +5025,7 @@
     "precio_normal": 3830.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-649",
@@ -5030,7 +5033,7 @@
     "precio_normal": 3840.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-650",
@@ -5038,7 +5041,7 @@
     "precio_normal": 9550.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-651",
@@ -5046,7 +5049,7 @@
     "precio_normal": 3990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-652",
@@ -5054,7 +5057,7 @@
     "precio_normal": 10700.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-653",
@@ -5062,7 +5065,7 @@
     "precio_normal": 3730.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-654",
@@ -5070,7 +5073,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-655",
@@ -5078,7 +5081,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-656",
@@ -5086,7 +5089,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-657",
@@ -5094,7 +5097,7 @@
     "precio_normal": 2790.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-658",
@@ -5102,7 +5105,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-659",
@@ -5110,7 +5113,7 @@
     "precio_normal": 1250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-660",
@@ -5118,7 +5121,7 @@
     "precio_normal": 6190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-661",
@@ -5126,7 +5129,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-662",
@@ -5134,7 +5137,7 @@
     "precio_normal": 5990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-663",
@@ -5142,15 +5145,15 @@
     "precio_normal": 2150.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-664",
-    "precio": 13752.0,
+    "precio": 17190.0,
     "precio_normal": 17190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-665",
@@ -5158,7 +5161,7 @@
     "precio_normal": 1810.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-666",
@@ -5166,7 +5169,7 @@
     "precio_normal": 6450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-667",
@@ -5174,7 +5177,7 @@
     "precio_normal": 2390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-668",
@@ -5182,7 +5185,7 @@
     "precio_normal": 14990.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-669",
@@ -5190,15 +5193,15 @@
     "precio_normal": 3730.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-670",
     "precio": 4290.0,
     "precio_normal": 4290.0,
-    "estado": "⚠️ Últ. precio (01/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "01/12/2026 06:34 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-671",
@@ -5206,7 +5209,7 @@
     "precio_normal": 1020.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-672",
@@ -5214,7 +5217,7 @@
     "precio_normal": 1440.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-673",
@@ -5222,7 +5225,7 @@
     "precio_normal": 3230.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-674",
@@ -5230,15 +5233,15 @@
     "precio_normal": 1490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-675",
     "precio": 1090.0,
     "precio_normal": 1340.0,
-    "estado": "⚠️ Últ. precio (08/12/2026)",
+    "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 03:57 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-676",
@@ -5246,7 +5249,7 @@
     "precio_normal": 2490.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-677",
@@ -5254,7 +5257,7 @@
     "precio_normal": 2250.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-678",
@@ -5262,7 +5265,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-679",
@@ -5270,7 +5273,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-680",
@@ -5278,7 +5281,7 @@
     "precio_normal": 2890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-681",
@@ -5286,7 +5289,7 @@
     "precio_normal": 1190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-682",
@@ -5294,7 +5297,7 @@
     "precio_normal": 1390.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-683",
@@ -5303,7 +5306,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 750.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-684",
@@ -5312,7 +5315,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1810.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-685",
@@ -5348,7 +5351,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 1390.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-689",
@@ -5357,7 +5360,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2450.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-690",
@@ -5366,7 +5369,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 2490.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-691",
@@ -5384,7 +5387,7 @@
     "estado": "Disponible",
     "error": null,
     "precio_socio2": 3060.0,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-693",
@@ -5392,7 +5395,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-694",
@@ -5406,7 +5409,7 @@
     "sku_interno": "TC-695",
     "precio": 2000.0,
     "precio_normal": 2000.0,
-    "estado": "Disponible",
+    "estado": "⚠️ Últ. precio (08/12/2026)",
     "error": null,
     "fecha_act": "08/12/2026 19:35 hrs"
   },
@@ -5416,7 +5419,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-697",
@@ -5424,7 +5427,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-698",
@@ -5432,7 +5435,7 @@
     "precio_normal": 2190.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-699",
@@ -5440,7 +5443,7 @@
     "precio_normal": 5890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-700",
@@ -5448,7 +5451,7 @@
     "precio_normal": 2000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-701",
@@ -5456,7 +5459,7 @@
     "precio_normal": 3450.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-702",
@@ -5464,7 +5467,7 @@
     "precio_normal": 2690.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-703",
@@ -5472,7 +5475,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-704",
@@ -5480,7 +5483,7 @@
     "precio_normal": 1890.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-705",
@@ -5488,7 +5491,7 @@
     "precio_normal": 755.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-706",
@@ -5496,7 +5499,7 @@
     "precio_normal": 2620.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-707",
@@ -5504,7 +5507,7 @@
     "precio_normal": 1290.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-708",
@@ -5512,7 +5515,7 @@
     "precio_normal": 500.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-709",
@@ -5520,7 +5523,7 @@
     "precio_normal": 1320.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-710",
@@ -5528,7 +5531,7 @@
     "precio_normal": 1000.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-711",
@@ -5536,7 +5539,7 @@
     "precio_normal": 800.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   },
   {
     "sku_interno": "TC-712",
@@ -5544,6 +5547,6 @@
     "precio_normal": 950.0,
     "estado": "Disponible",
     "error": null,
-    "fecha_act": "08/12/2026 19:35 hrs"
+    "fecha_act": "09/12/2026 13:52 hrs"
   }
 ]
