@@ -1,7 +1,7 @@
 {
-  "fecha": "26/12/2026 20:52 hrs",
+  "fecha": "27/12/2026 07:27 hrs",
   "total_skus": 684,
-  "exitosos": 485,
+  "exitosos": 515,
   "fallos": [
     {
       "retailer": "alvi",
@@ -215,18 +215,8 @@
     },
     {
       "retailer": "acuenta",
-      "sku_interno": "TC-699",
-      "error": "SKU '1187002' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "acuenta",
       "sku_interno": "TC-700",
       "error": "SKU '1081032' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-009",
-      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -255,11 +245,6 @@
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-026",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
       "sku_interno": "TC-027",
       "error": "HTTP 403"
     },
@@ -271,6 +256,11 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-029",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-030",
       "error": "HTTP 403"
     },
     {
@@ -295,6 +285,16 @@
     },
     {
       "retailer": "tottus",
+      "sku_interno": "TC-102",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-103",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
       "sku_interno": "TC-104",
       "error": "HTTP 403"
     },
@@ -305,12 +305,12 @@
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-107",
+      "sku_interno": "TC-106",
       "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-108",
+      "sku_interno": "TC-107",
       "error": "HTTP 403"
     },
     {
@@ -336,7 +336,7 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-113",
-      "error": "HTTP 403"
+      "error": "Sin stock"
     },
     {
       "retailer": "tottus",
@@ -416,7 +416,7 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-129",
-      "error": "Sin stock"
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -436,11 +436,6 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-266",
-      "error": "Sin stock"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-267",
       "error": "HTTP 403"
     },
     {
@@ -451,11 +446,6 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-269",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-270",
       "error": "HTTP 403"
     },
     {
@@ -475,12 +465,12 @@
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-274",
+      "sku_interno": "TC-275",
       "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-275",
+      "sku_interno": "TC-276",
       "error": "HTTP 403"
     },
     {
@@ -501,7 +491,7 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-281",
-      "error": "HTTP 403"
+      "error": "Sin stock"
     },
     {
       "retailer": "tottus",
@@ -511,7 +501,7 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-283",
-      "error": "HTTP 403"
+      "error": "Sin stock"
     },
     {
       "retailer": "tottus",
@@ -520,17 +510,7 @@
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-285",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
       "sku_interno": "TC-365",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-366",
       "error": "HTTP 403"
     },
     {
@@ -556,11 +536,26 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-371",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-372",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-373",
       "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
       "sku_interno": "TC-375",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-376",
       "error": "HTTP 403"
     },
     {
@@ -581,47 +576,27 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-569",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-572",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-575",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-579",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-585",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-586",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-590",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "tottus",
-      "sku_interno": "TC-593",
       "error": "Sin stock"
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-594",
+      "sku_interno": "TC-575",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-586",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-593",
       "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-594",
+      "error": "Sin stock"
     },
     {
       "retailer": "tottus",
@@ -631,7 +606,7 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-604",
-      "error": "Sin stock"
+      "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
@@ -661,6 +636,11 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-629",
+      "error": "HTTP 403"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-633",
       "error": "HTTP 403"
     },
     {
@@ -700,12 +680,12 @@
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-678",
+      "sku_interno": "TC-679",
       "error": "HTTP 403"
     },
     {
       "retailer": "tottus",
-      "sku_interno": "TC-679",
+      "sku_interno": "TC-680",
       "error": "HTTP 403"
     },
     {
@@ -715,158 +695,18 @@
     },
     {
       "retailer": "liquimax",
-      "sku_interno": "TC-464",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
       "sku_interno": "TC-465",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-466",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-467",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-468",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-469",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-470",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-471",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-472",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-473",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-474",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-475",
-      "error": "HTTP 403"
+      "error": "Error Liquimax: Expecting value: line 1 column 1 (char 0)"
     },
     {
       "retailer": "liquimax",
       "sku_interno": "TC-476",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-477",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-478",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-479",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-480",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-481",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-482",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-483",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-484",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-485",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-486",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-487",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-488",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-489",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-490",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-491",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-492",
-      "error": "HTTP 403"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-493",
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     {
       "retailer": "liquimax",
       "sku_interno": "TC-494",
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     {
       "retailer": "centralmayorista",
@@ -942,6 +782,16 @@
       "retailer": "unimarc",
       "sku_interno": "TC-618",
       "error": "HTTP 404"
+    },
+    {
+      "retailer": "imanweb",
+      "sku_interno": "TC-528",
+      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
+    },
+    {
+      "retailer": "imanweb",
+      "sku_interno": "TC-529",
+      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
     },
     {
       "retailer": "imanweb",
