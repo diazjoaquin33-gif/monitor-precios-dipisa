@@ -1,7 +1,7 @@
 {
-  "fecha": "28/12/2026 18:56 hrs",
+  "fecha": "29/12/2026 08:10 hrs",
   "total_skus": 684,
-  "exitosos": 575,
+  "exitosos": 567,
   "fallos": [
     {
       "retailer": "alvi",
@@ -110,6 +110,16 @@
     },
     {
       "retailer": "santaisabel",
+      "sku_interno": "TC-240",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
+      "sku_interno": "TC-245",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
       "sku_interno": "TC-252",
       "error": "HTTP 404"
     },
@@ -155,12 +165,27 @@
     },
     {
       "retailer": "santaisabel",
+      "sku_interno": "TC-601",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
       "sku_interno": "TC-607",
       "error": "HTTP 404"
     },
     {
       "retailer": "santaisabel",
       "sku_interno": "TC-611",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
+      "sku_interno": "TC-615",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "santaisabel",
+      "sku_interno": "TC-642",
       "error": "HTTP 404"
     },
     {
@@ -215,11 +240,6 @@
     },
     {
       "retailer": "acuenta",
-      "sku_interno": "TC-695",
-      "error": "HTTP 502"
-    },
-    {
-      "retailer": "acuenta",
       "sku_interno": "TC-700",
       "error": "SKU '1081032' no encontrado en Instaleap"
     },
@@ -236,6 +256,11 @@
     {
       "retailer": "tottus",
       "sku_interno": "TC-032",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-033",
       "error": "Sin stock"
     },
     {
@@ -320,6 +345,11 @@
     },
     {
       "retailer": "tottus",
+      "sku_interno": "TC-367",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
       "sku_interno": "TC-368",
       "error": "Sin stock"
     },
@@ -395,8 +425,38 @@
     },
     {
       "retailer": "tottus",
+      "sku_interno": "TC-633",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
       "sku_interno": "TC-674",
       "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-675",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "tottus",
+      "sku_interno": "TC-676",
+      "error": "Sin stock"
+    },
+    {
+      "retailer": "liquimax",
+      "sku_interno": "TC-465",
+      "error": "Error Liquimax: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "retailer": "liquimax",
+      "sku_interno": "TC-476",
+      "error": "HTTP 404"
+    },
+    {
+      "retailer": "liquimax",
+      "sku_interno": "TC-494",
+      "error": "HTTP 404"
     },
     {
       "retailer": "centralmayorista",
@@ -432,21 +492,6 @@
       "retailer": "centralmayorista",
       "sku_interno": "TC-710",
       "error": "SKU '5065027' no encontrado en Instaleap"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-465",
-      "error": "Error Liquimax: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-476",
-      "error": "HTTP 404"
-    },
-    {
-      "retailer": "liquimax",
-      "sku_interno": "TC-494",
-      "error": "HTTP 404"
     },
     {
       "retailer": "unimarc",
@@ -501,12 +546,7 @@
     {
       "retailer": "imanweb",
       "sku_interno": "TC-548",
-      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
-    },
-    {
-      "retailer": "imanweb",
-      "sku_interno": "TC-549",
-      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
+      "error": "slug 'p-toalla-swan-blanca-absorb-dh-45mt-x1' no encontrado"
     },
     {
       "retailer": "imanweb",
@@ -531,12 +571,12 @@
     {
       "retailer": "imanweb",
       "sku_interno": "TC-563",
-      "error": "slug 'serv-giulietta-mesa-240-und-x10' no encontrado"
+      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
     },
     {
       "retailer": "imanweb",
       "sku_interno": "TC-564",
-      "error": "slug 'serv-low-270un-23x22cm-x10un' no encontrado"
+      "error": "Error imanweb: HTTPSConnectionPool(host='www.imanweb.cl', port=443): Read timed out. (read time"
     },
     {
       "retailer": "imanweb",
